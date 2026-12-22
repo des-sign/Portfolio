@@ -130,8 +130,7 @@ body {
 
   
   
-   @media (max-width: 768px) {
-
+ @media (max-width: 768px) {
 
   body {
     height: auto;
@@ -139,11 +138,32 @@ body {
   }
 
 
- /* Burger aus */
+  
+/* Burger aus */
   .burger {
     display: none !important;
   }
 
+  /* Pfeil im Header rechts oben */
+  .next {
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 20px;
+  }
+
+  .next-link {
+    display: block;
+    font-size: 32px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: none !important;
+  }
+  
 
 
      
@@ -222,29 +242,31 @@ body {
 }
 }
 
-        /* ================= NEXT ================= */
+     
+/* Pfeil Desktop, wie auf Seite 2 */
+  
+@media (min-width: 769px) {
+  .next {
+    display: flex;
+    width: 60px;
+    height: 100px;
+    margin-left: 15px;
+    align-items: center;
+    justify-content: center;
+  }
 
-.next {
-  display: block;
-  width: 100%;
-  background: black;
+  .next-link {
+    display: block;
+    font-size: 30px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background-image: none !important;
+  }
+
 }
-
-.next-link {
-  display: flex;
-  width: 60px;
-  height: 100px;
-  margin-left: 15px;
-  background: black;
-  align-items: center;
-  justify-content: center;
-  font-size: 30px;
-  font-weight: 900;
-  color: white;
-  text-decoration: none;
-}
-
-} 
 
 </style>
 </head>
@@ -342,6 +364,8 @@ body {
 
 
 </div>
+
+  
 
   
 <script>
