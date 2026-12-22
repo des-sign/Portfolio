@@ -141,24 +141,6 @@ body {
     display: none !important;
   }
 
-  /* Pfeil im Header rechts oben */
-  .next {
-    display: block;
-    position: absolute;
-    top: 5px;
-    right: 20px;
-    font-size: 32px;
-    font-weight: 900;
-    color: white;
-    text-decoration: none;
-  }
-
-  .next:active {
-    transform: translateX(4px);
-  }
-
-    
-
   /* ================= HEADER ================= */
   .section:first-of-type .inner {
     display: flex;
@@ -218,6 +200,32 @@ body {
     margin-top: 40px;
   }
 }
+
+  
+      /* ================= NEXT ================= */
+
+.next {
+  display: block;
+  width: 100%;
+  background: black;
+}
+
+.next-link {
+  display: flex;
+  width: 60px;
+  height: 100px;
+  margin-left: 15px;
+  background: black;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 900;
+  color: white;
+  text-decoration: none;
+}
+
+} 
+  
 
 </style>
 </head>
@@ -296,11 +304,17 @@ body {
   </div>
 </div>
 
- <a class="next" href="/01_seite/fischer.html">›</a>
-  
-  <hr style="border: none; border-top: 2px solid white; width: 25px; margin: 80px 20px 0 20px;">
+    <div class="next">
 
 
+  <a class="next-link" href="/01_seite/aak.html">›</a>
+    
+  <br>
+  <br>
+  <br>
+
+
+</div>
 
   
 <script>
