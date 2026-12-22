@@ -81,6 +81,7 @@ body {
 .burger.open span:nth-child(2) {
   transform: translateY(-5px) rotate(-45deg);
 }
+  
 
 /* MENÜ */
 .nav-menu {
@@ -298,6 +299,16 @@ body {
     background-image: none !important;
   }
 
+}
+
+  @media (max-width: 768px) {
+  body > div.next:not(.section) {
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    margin: 0;
+  }
 }
 
   
