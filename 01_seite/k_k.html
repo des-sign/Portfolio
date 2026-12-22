@@ -186,15 +186,33 @@ body {
     overflow-x: hidden;
   }
 
-      body > div:not(.section) {
-    margin: 0 !important;
-  }
 
-
-    /* Burger aus */
+  
+/* Burger aus */
   .burger {
     display: none !important;
   }
+
+  /* Pfeil im Header rechts oben */
+  .next {
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 20px;
+  }
+
+  .next-link {
+    display: block;
+    font-size: 32px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: none !important;
+  }
+  
 
  
 
@@ -207,26 +225,7 @@ body {
     padding: 20px;
   }
 
- /* Burger aus */
-  .burger {
-    display: none !important;
-  }
-
-  /* Pfeil im Header rechts oben */
-  .next {
-    display: block;
-    position: absolute;
-    top: 5px;
-    right: 20px;
-    font-size: 32px;
-    font-weight: 900;
-    color: white;
-    text-decoration: none;
-  }
-
-  .next:active {
-    transform: translateX(4px);
-  }
+ 
   
 
   /* ================= CONTENT ================= */
