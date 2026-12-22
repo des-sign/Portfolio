@@ -283,34 +283,6 @@ body {
     margin: 0 auto;   /* 🔥 zentriert */
   padding: 40px 0 !important;
   }
-
-  /* letztes Bild immer voll breit */
-  body > div:not(.section):last-of-type img {
-    width: 100% !important;
-  }
-
-  /* 👉 Bild 3 VOR Bild 2 (funktioniert OHNE order) */
-  body > div:not(.section):nth-last-of-type(1) {
-    /* Bild 3 */
-  }
-
-  body > div:not(.section):nth-last-of-type(2) {
-    /* Bild 2 */
-  }
-
-  /* einfach tauschen über Flex am Body */
-  body {
-    display: flex;
-    flex-direction: column;
-  }
-
-  body > div:not(.section):nth-of-type(4) {
-    order: 2;
-  }
-
-  body > div:not(.section):nth-of-type(5) {
-    order: 1;
-  }
 }
   
   
