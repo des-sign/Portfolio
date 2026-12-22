@@ -259,6 +259,20 @@ div[style*="width: 2px"][style*="background"] {
   display: none !important;
 }
 
+/* Pfeil Desktop, wie auf Seite 2 */
+@media (min-width: 769px) {
+  .next {
+    display: flex;
+    width: 60px;
+    height: 100px;
+    margin-left: 15px;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none;
+  }
 }
   
 </style>
@@ -364,10 +378,9 @@ div[style*="width: 2px"][style*="background"] {
 <br>
 <br>
 
-   <a class="next" href="/01_seite/philia.html">›</a>
+<a class="next" href="/01_seite/philia.html">›</a>
 
-  
-    <hr style="border: none; border-top: 2px solid white; width: 25px; margin: 80px 20px 0 20px;">
+
   
 <script>
   function toggleMenu() {
