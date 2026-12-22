@@ -161,6 +161,7 @@ body {
   }
 
 
+  
 /* Burger aus */
   .burger {
     display: none !important;
@@ -172,15 +173,21 @@ body {
     position: absolute;
     top: 5px;
     right: 20px;
+  }
+
+  .next-link {
+    display: block;
     font-size: 32px;
     font-weight: 900;
     color: white;
-    text-decoration: none;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: none !important;
   }
-
-  .next:active {
-    transform: translateX(4px);
-  }
+  
+  
 
   
   /* ================= HEADER ================= */
@@ -262,7 +269,6 @@ div[style*="width: 2px"][style*="background"] {
 
 
 
-  
 /* Pfeil Desktop, wie auf Seite 2 */
   
 @media (min-width: 769px) {
@@ -281,11 +287,12 @@ div[style*="width: 2px"][style*="background"] {
     font-weight: 900;
     color: white;
     text-decoration: none !important;
-    border: 0 !important;
-    outline: none;
-    box-shadow: none;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background-image: none !important;
   }
- }
+
+}
 
 
   
@@ -388,12 +395,19 @@ div[style*="width: 2px"][style*="background"] {
   <img src="../04_portfolio/takeashot_cover_3.jpg" style="width:410px; height: auto; object-fit:cover;">
 </div>
 
-<br>
-<br>
-<br>
 
-<a class="next" href="/01_seite/philia.html">›</a>
 
+  <div class="next">
+
+
+  <a class="next-link" href="/01_seite/philia.html">›</a>
+    
+  <br>
+  <br>
+  <br>
+
+
+</div>
 
   
 <script>
