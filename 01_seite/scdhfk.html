@@ -154,14 +154,16 @@ body {
 
   
   
-@media (max-width: 768px) {
+@@media (max-width: 768px) {
 
   body {
     height: auto;
     overflow-x: hidden;
   }
 
-  /* Burger aus */
+
+  
+/* Burger aus */
   .burger {
     display: none !important;
   }
@@ -172,16 +174,19 @@ body {
     position: absolute;
     top: 5px;
     right: 20px;
+  }
+
+  .next-link {
+    display: block;
     font-size: 32px;
     font-weight: 900;
     color: white;
-    text-decoration: none;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: none !important;
   }
-
-  .next:active {
-    transform: translateX(4px);
-  }
-  
 
 
   
@@ -264,6 +269,32 @@ body {
     display: none !important;
   }
 }
+
+  /* Pfeil Desktop, wie auf Seite 2 */
+  
+@media (min-width: 769px) {
+  .next {
+    display: flex;
+    width: 60px;
+    height: 100px;
+    margin-left: 15px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .next-link {
+    display: block;
+    font-size: 30px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background-image: none !important;
+  }
+
+}
+
   
 </style>
 </head>
@@ -362,13 +393,15 @@ body {
 </div>
 
 
-<br>
-<br>
-<br>
-   <a class="next" href="/01_seite/otto.html">›</a>
+   <div class="next">
 
-  
-    <hr style="border: none; border-top: 2px solid white; width: 25px; margin: 80px 20px 0 20px;">
+
+  <a class="next-link" href="/01_seite/otto.html">›</a>
+    
+  <br>
+  <br>
+  <br>
+
 
 <script>
   function toggleMenu() {
