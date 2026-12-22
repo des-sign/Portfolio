@@ -144,21 +144,26 @@ body {
     display: none !important;
   }
 
-  /* Pfeil im Header rechts oben */
+ /* Pfeil im Header rechts oben */
   .next {
     display: block;
     position: absolute;
     top: 5px;
     right: 20px;
+  }
+
+  .next-link {
+    display: block;
     font-size: 32px;
     font-weight: 900;
     color: white;
-    text-decoration: none;
+    text-decoration: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: none !important;
+    outline: none !important;
   }
-
-  .next:active {
-    transform: translateX(4px);
-  }
+  
 
   
 
@@ -287,6 +292,32 @@ body {
 
 }
 
+       
+/* Pfeil Desktop, wie auf Seite 2 */
+  
+@media (min-width: 769px) {
+  .next {
+    display: flex;
+    width: 60px;
+    height: 100px;
+    margin-left: 15px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .next-link {
+    display: block;
+    font-size: 30px;
+    font-weight: 900;
+    color: white;
+    text-decoration: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background-image: none !important;
+  }
+
+}
+
 </style>
 </head>
 <body>
@@ -377,11 +408,20 @@ body {
 </div>
 
          
-<br>
-<br>
-<br>
 
-<a class="next" href="/01_seite/typo_design.html">›</a>
+
+
+  <div class="next">
+
+
+  <a class="next-link" href="/01_seite/typo_design.html">›</a>
+    
+  <br>
+  <br>
+  <br>
+
+
+</div>
 
 
   
