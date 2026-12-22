@@ -343,21 +343,23 @@ body {
   
 
 .next {
-  position: fixed;
-  top: 50%;
-  right: 0;
-  transform: translateY(-50%);
+  display: block;
+  width: 100%;
+  background: black;
+}
+
+.next-link {
+  display: flex;
   width: 60px;
   height: 100px;
+  margin-left: 40px;
   background: black;
-  display: flex;
   align-items: center;
   justify-content: center;
   font-size: 40px;
   font-weight: 900;
   color: white;
   text-decoration: none;
-  z-index: 999;
 }
 
 
@@ -468,7 +470,7 @@ body {
 
   <hr style="border: none; border-top: 3px solid white; width: 25px; margin: 80px 20px 0 40px;">
 
-  <a class="next" href="/01_seite/aak.html">›</a>
+  <a class="next-link" href="/01_seite/aak.html">›</a>
 
 </div>
   
