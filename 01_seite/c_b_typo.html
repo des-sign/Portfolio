@@ -131,20 +131,13 @@ body {
   
   
     
-@media (max-width: 768px) {
-
-  body {
-    height: auto;
-    overflow-x: hidden;
-  }
-
-
+  
 /* Burger aus */
   .burger {
     display: none !important;
   }
 
- /* Pfeil im Header rechts oben */
+  /* Pfeil im Header rechts oben */
   .next {
     display: block;
     position: absolute;
@@ -163,7 +156,6 @@ body {
     background: none !important;
     outline: none !important;
   }
-  
 
   
 
@@ -241,81 +233,40 @@ body {
 }
 }
 
-
-      /* ================= NEXT ================= */
-
-.next {
-  display: block;
-  width: 100%;
-  background: black;
-}
-
-.next-link {
-  display: flex;
-  width: 60px;
-  height: 100px;
-  margin-left: 15px;
-  background: black;
-  align-items: center;
-  justify-content: center;
-  font-size: 30px;
-  font-weight: 900;
-  color: white;
-  text-decoration: none;
-}
-
-}
-
-  
-/* Pfeil Desktop, wie auf Seite 2 */
-  
-@media (min-width: 769px) {
-  .next {
-    display: flex;
-    width: 60px;
-    height: 100px;
-    margin-left: 15px;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .next-link {
-    display: block;
-    font-size: 30px;
-    font-weight: 900;
-    color: white;
-    text-decoration: none !important;
-    border: 0 !important;
-    outline: none;
-    box-shadow: none;
-  }
-
-}
-
        
-/* Pfeil Desktop, wie auf Seite 2 */
+@media (max-width: 768px) {
+
+  body {
+    height: auto;
+    overflow-x: hidden;
+  }
+
+
   
-@media (min-width: 769px) {
+/* Burger aus */
+  .burger {
+    display: none !important;
+  }
+
+  /* Pfeil im Header rechts oben */
   .next {
-    display: flex;
-    width: 60px;
-    height: 100px;
-    margin-left: 15px;
-    align-items: center;
-    justify-content: center;
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 20px;
   }
 
   .next-link {
     display: block;
-    font-size: 30px;
+    font-size: 32px;
     font-weight: 900;
     color: white;
     text-decoration: none !important;
-    border-bottom: none !important;
+    border: none !important;
     box-shadow: none !important;
-    background-image: none !important;
+    background: none !important;
+    outline: none !important;
   }
-
 }
 
 </style>
@@ -424,6 +375,7 @@ body {
 </div>
 
 
+  
   
 <script>
   function toggleMenu() {
